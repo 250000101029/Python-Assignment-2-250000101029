@@ -1,0 +1,6 @@
+a = float(input("a: "))
+b = float(input("b: "))
+print("Sum =", a + b)
+print("Difference =", a - b)
+print("Product =", a * b)
+print("Quotient =", a / b if b != 0 else "undefined")
